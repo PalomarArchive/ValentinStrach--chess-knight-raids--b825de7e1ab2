@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Four knight raids: a short certificate that no three blind chess moves are always legal"
+type: software
+authors:
+  - family-names: Strach
+    given-names: Valentin
+    affiliation: Progresser en maths
+date-released: 2026-12-23
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/ValentinStrach/chess-knight-raids"
+url: "https://progresser-en-maths.com/echecs-coups-a-l-aveugle/"
+abstract: >-
+  Black writes a list of chess moves before the game and White plays anything. Bo Cowgill proved in Lean that two moves
+  can be guaranteed legal and three cannot. Four fixed lines of White, all knight moves, refute every list of three
+  moves (proof by hand and in Lean 4), and no three lines do, whatever the pieces used (Lean 4). Exact values for the
+  960 starting arrays of Chess960 are computed. Produced with Claude Opus 5.6 (Anthropic) under the author's direction.

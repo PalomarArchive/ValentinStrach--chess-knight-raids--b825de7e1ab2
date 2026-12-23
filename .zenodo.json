@@ -1,0 +1,35 @@
+{
+  "title": "Four knight raids: a short certificate that no three blind chess moves are always legal",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-23",
+  "language": "eng",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Strach, Valentin",
+      "affiliation": "Progresser en maths"
+    }
+  ],
+  "description": "<p>Black writes a list of chess moves before the game and White plays anything. How many moves can be guaranteed legal? Bo Cowgill proved in Lean in December 2026 that the answer is two. We give a short certificate that three is impossible: four fixed lines of White, all knight moves (Nc3-Nd5-Nf6, Na3-Nb5-Nd6, Nf3-Nd4-Ne6, Nf3-Ne5-Nc6), refute every list of three moves. The proof takes one page and is also formalised in Lean 4 without Mathlib. We prove in Lean that four is the least possible number: no three lines of White refute every list, whatever the pieces used and however long the lines. For the 960 starting arrays of Chess960, three moves are never safe, two are in 948 arrays, and the exact least number of White lines is computed for each array and checked with a second program.</p><p>Contributions: the question and the bound of two are due to Bo Cowgill. This work was directed by Valentin Strach. The searches, programs, proofs, Lean code and text were produced by Claude Opus 5.6 (Anthropic) under his direction. Codex (OpenAI, model GPT-6.3 Astra), at the request of Valentin Strach, found independently three of the counts (173 safe lists of two moves, 227 after 1.e4, one safe list of three moves after 1.e4) and did not examine the theorems. Not peer reviewed.</p>",
+  "keywords": [
+    "chess",
+    "Chess960",
+    "games with imperfect information",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/bocowgill/chess-delayed-information",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://progresser-en-maths.com/echecs-coups-a-l-aveugle/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

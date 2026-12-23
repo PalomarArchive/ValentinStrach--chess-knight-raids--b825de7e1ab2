@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KnightRaids.four_raids",
+    "KnightRaids.safe_length_le_two",
+    "KnightRaids.two_safe",
+    "KnightRaids.four_le_of_refutes_all"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,15 @@
+name = "knight-raids"
+defaultTargets = ["Challenge", "Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "KnightRaids"
+
+[[lean_exe]]
+name = "perft"
+root = "Perft"

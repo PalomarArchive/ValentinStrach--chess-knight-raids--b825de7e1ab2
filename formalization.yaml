@@ -1,0 +1,99 @@
+version: "v0.4"
+project:
+  name: "Four knight raids: a minimal certificate that three blind chess moves are never safe"
+  description: >-
+    Black writes a list of chess moves before the game and White plays anything. Bo Cowgill proved in
+    Lean that two moves can be guaranteed legal and three cannot. We prove that four fixed lines of
+    White, all knight moves, refute every list of three moves, and that no three lines of White do,
+    whatever the pieces used and however long the lines.
+  authors: ["Valentin Strach"]
+  responsible_maintainers: ["Valentin Strach"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO", "cs.GT"]
+  msc2020: ["91A46", "00A08"]
+
+sources:
+  - title: "Four knight raids: a short certificate that no three blind chess moves are always legal"
+    type: original-proof
+    relationship: other
+    location: "NOTE.md in this repository"
+    note: >-
+      The family of four lines, its proof by hand and its minimality were obtained in this project and
+      are first presented here, to our knowledge. PRIOR_WORK.md states what was searched.
+  - title: "Chess under delayed information"
+    id: "https://github.com/bocowgill/chess-delayed-information"
+    authors: ["Bo Cowgill"]
+    type: other
+    relationship: background
+    note: >-
+      Origin of the question. Proves in Lean that the greatest number of moves Black can fix in advance
+      is two. The statement safe_length_le_two is part of that theorem.
+    author_endorsement: not-contacted
+
+related_formalizations:
+  - id: "https://github.com/bocowgill/chess-delayed-information"
+    relationship: independent
+    note: >-
+      Lean 4 with Mathlib, on the chess model of Formal Conjectures. The present code was written
+      separately, shares no source with it, and does not depend on Mathlib.
+
+status:
+  scope: >-
+    The four raids, the bound of two moves, one safe list of two moves, and the minimality of four
+    lines. Not formalised: the results on Chess960 and the counts of safe lists (folders code and data).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent wrote the rules engines and the searches, found the four raids and the eight witness
+        lists, and wrote the informal proofs, the Lean statements and proofs, and the documentation.
+      prompting_notes: >-
+        The maintainer chose the topic and asked whether four is the least number of lines, for the
+        study of Chess960, and for the formalisation.
+  notes: >-
+    The finite computations of the proofs are evaluated by the Lean kernel (decide +kernel); no
+    native_decide is used. Codex (GPT-6.3 Astra) found independently three counts of safe lists given in
+    NOTE.md, section 7; it took no part in the Lean code and did not examine the theorems.
+
+fidelity:
+  divergences: >-
+    Positions carry no move counters nor history: draw rules never change the legality of a move. A
+    list is a list of moves given by their squares and promotion piece; most such lists contain moves
+    that can never be played, and the statements hold for them too. A line refutes a list when it is
+    legal move by move against the list up to a White move after which the next move of the list is
+    illegal.
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    No independent review of the formal statements has been made yet. The rules were compared with
+    python-chess on 397 positions (code/check_rules.py).
+
+alignment:
+  namespace: KnightRaids
+  statements:
+    - source: "NOTE.md, Theorem 1"
+      lean: KnightRaids.four_raids
+      module: Solution
+      status: proved
+    - source: "NOTE.md, section 1 (upper bound of B. Cowgill)"
+      lean: KnightRaids.safe_length_le_two
+      module: Solution
+      status: proved
+    - source: "NOTE.md, section 1 (lower bound of B. Cowgill)"
+      lean: KnightRaids.two_safe
+      module: Solution
+      status: proved
+    - source: "NOTE.md, Theorem 2"
+      lean: KnightRaids.four_le_of_refutes_all
+      module: Solution
+      status: proved
