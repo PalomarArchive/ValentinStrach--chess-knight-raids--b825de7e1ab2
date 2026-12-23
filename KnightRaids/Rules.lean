@@ -2,6 +2,8 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
+module
+
 /-!
 # The rules of chess, up to the legality of a single move
 
@@ -12,6 +14,8 @@ Draw rules play no role: they never change the legality of a move on the board.
 
 All functions are computable, so that the kernel of Lean can evaluate them.
 -/
+
+@[expose] public section
 
 namespace KnightRaids
 

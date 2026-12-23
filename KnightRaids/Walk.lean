@@ -2,7 +2,9 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Moves
+module
+
+public import KnightRaids.Moves
 
 /-!
 # Which lists can one line of White refute together?
@@ -10,6 +12,8 @@ import KnightRaids.Moves
 Several lists of replies are followed at the same time through every line of White. For each line
 we record the numbers of the lists it refutes, and check that they fit in one of the given groups.
 -/
+
+@[expose] public section
 
 namespace KnightRaids
 

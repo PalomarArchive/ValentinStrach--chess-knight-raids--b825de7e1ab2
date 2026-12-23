@@ -2,10 +2,14 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Part3
+module
+
+public import KnightRaids.Part3
 
 /-! Computation, first moves of White, part 4 of 4. Several minutes.
 Part 3 is imported only to avoid computing the four parts at once, which would take too much memory. -/
+
+@[expose] public section
 
 set_option Elab.async false
 

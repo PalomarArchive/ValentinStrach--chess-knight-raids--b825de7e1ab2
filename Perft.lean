@@ -2,10 +2,14 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Moves
+module
+
+public import KnightRaids.Moves
 
 /-! Counts of positions, compared with python-chess by `code/check_rules.py`.
 Reads lines `board white wk wq bk bq ep depth` (numbers) and prints one count for each. -/
+
+@[expose] public section
 
 open KnightRaids
 

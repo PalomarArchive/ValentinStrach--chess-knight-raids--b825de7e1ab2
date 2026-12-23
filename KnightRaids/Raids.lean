@@ -2,7 +2,9 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Moves
+module
+
+public import KnightRaids.Moves
 
 /-!
 # Four raids refute every list of three replies
@@ -10,6 +12,8 @@ import KnightRaids.Moves
 The computation follows the four lines at the same time. A list which none of them refutes must
 start with a reply legal after the first move of every line, and so on.
 -/
+
+@[expose] public section
 
 namespace KnightRaids
 

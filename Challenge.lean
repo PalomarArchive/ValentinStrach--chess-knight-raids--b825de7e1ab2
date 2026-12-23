@@ -2,6 +2,7 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
+module
 
 /-!
 # Three moves of Black fixed in advance: statements
@@ -18,6 +19,8 @@ optimality.
 
 The rules come first, then the definitions `Safe` and `refutes`, then the statements.
 -/
+
+@[expose] public section
 
 /-!
 # The rules of chess, up to the legality of a single move

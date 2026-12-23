@@ -2,9 +2,13 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Witnesses
+module
+
+public import KnightRaids.Witnesses
 
 /-! Computation, first moves of White, part 1 of 4. Several minutes. -/
+
+@[expose] public section
 
 set_option Elab.async false
 

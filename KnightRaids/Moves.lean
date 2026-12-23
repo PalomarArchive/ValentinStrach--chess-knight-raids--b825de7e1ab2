@@ -2,7 +2,9 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Statements
+module
+
+public import KnightRaids.Statements
 
 /-!
 # A complete list of the legal moves of a position
@@ -10,6 +12,8 @@ import KnightRaids.Statements
 A table gives, for each piece and each square, the squares reachable on some board. It only speeds
 up the computation: `mem_targets` proves that no square is missing.
 -/
+
+@[expose] public section
 
 namespace KnightRaids
 

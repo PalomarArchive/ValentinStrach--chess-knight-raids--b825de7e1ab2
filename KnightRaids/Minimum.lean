@@ -2,15 +2,19 @@
 Copyright (c) 2026 Valentin Strach. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import KnightRaids.Raids
-import KnightRaids.Part1
-import KnightRaids.Part2
-import KnightRaids.Part3
-import KnightRaids.Part4
+module
+
+public import KnightRaids.Raids
+public import KnightRaids.Part1
+public import KnightRaids.Part2
+public import KnightRaids.Part3
+public import KnightRaids.Part4
 
 /-!
 # Three lines of White never suffice
 -/
+
+@[expose] public section
 
 namespace KnightRaids
 
