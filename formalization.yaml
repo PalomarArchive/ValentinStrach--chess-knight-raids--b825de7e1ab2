@@ -15,28 +15,35 @@ classification:
   msc2020: ["91A46", "00A08"]
 
 sources:
-  - title: "Four knight raids: a short certificate that no three blind chess moves are always legal"
-    type: original-proof
-    relationship: other
-    location: "NOTE.md in this repository"
-    note: >-
-      The family of four lines, its proof by hand and its minimality were obtained in this project and
-      are first presented here, to our knowledge. PRIOR_WORK.md states what was searched.
   - title: "Chess under delayed information"
     id: "https://github.com/bocowgill/chess-delayed-information"
     authors: ["Bo Cowgill"]
     type: other
-    relationship: background
+    relationship: independently-proves
     note: >-
-      Origin of the question. Proves in Lean that the greatest number of moves Black can fix in advance
-      is two. The statement safe_length_le_two is part of that theorem.
+      Origin of the question. Bo Cowgill proved first, in Lean, that the greatest number of moves Black can
+      fix in advance is two. Two of our four selected declarations prove that sharp bound again, by separate
+      code: KnightRaids.safe_length_le_two (upper bound) and KnightRaids.two_safe (a safe list of two moves).
+      That result is his and no originality is claimed for it. The other two selected declarations,
+      KnightRaids.four_raids and KnightRaids.four_le_of_refutes_all, are not in his work, as far as we found.
     author_endorsement: not-contacted
+  - title: "Four knight raids: a short certificate that no three blind chess moves are always legal"
+    id: "https://doi.org/10.5281/zenodo.25575197"
+    authors: ["Valentin Strach"]
+    type: other
+    relationship: formalizes
+    location: "NOTE.md in this repository, Theorems 1 and 2"
+    note: >-
+      Informal account written in this project. Only two results in it are claimed as original here, to our
+      knowledge: the certificate made of four raids (Theorem 1, KnightRaids.four_raids) and its minimality
+      (Theorem 2, KnightRaids.four_le_of_refutes_all). One of the four raids, Nf3-e5-c6, already occurs among
+      the White lines of Cowgill's proof. PRIOR_WORK.md states what was searched; priority is not claimed.
 
 related_formalizations:
   - id: "https://github.com/bocowgill/chess-delayed-information"
     relationship: independent
     note: >-
-      Lean 4 with Mathlib, on the chess model of Formal Conjectures. The present code was written
+      Palomar PALOMAR-2026-12-23-000048. Lean 4 with Mathlib, on the chess model of Formal Conjectures. The present code was written
       separately, shares no source with it, and does not depend on Mathlib.
 
 status:

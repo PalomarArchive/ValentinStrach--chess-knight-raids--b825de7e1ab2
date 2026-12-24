@@ -7,7 +7,7 @@ Black writes a list of moves before the game, White plays anything, and the list
 2. **Three lines never suffice** (Lean 4), whatever the pieces used and however long the lines.
 3. **Chess960** (computation, checked with a second program): three moves are never safe; two are in 948 arrays, and the other twelve are exactly those with queen a1, bishop b1, king g1, and their mirror images; the least number of lines refuting all lists of three moves is 3, 4, 5 or 6 (52, 539, 350 and 19 arrays).
 
-The full text, with proofs, limits and contributions, is in **[NOTE.md](NOTE.md)**. Earlier work: [PRIOR_WORK.md](PRIOR_WORK.md). Not peer reviewed.
+The full text, with proofs, limits and contributions, is in **[NOTE.md](NOTE.md)**. Earlier work: [PRIOR_WORK.md](PRIOR_WORK.md). Preprint: [alphaXiv 2612.four-knight-raids](https://www.alphaxiv.org/abs/2612.four-knight-raids). Archived version 1.0.0: [10.5281/zenodo.25575197](https://doi.org/10.5281/zenodo.25575197). Not peer reviewed.
 
 ## Lean
 

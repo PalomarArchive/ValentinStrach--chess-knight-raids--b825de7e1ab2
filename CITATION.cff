@@ -9,6 +9,7 @@ authors:
 date-released: 2026-12-23
 version: 1.0.0
 license: Apache-2.0
+doi: 10.5281/zenodo.25575197
 repository-code: "https://github.com/ValentinStrach/chess-knight-raids"
 url: "https://progresser-en-maths.com/echecs-coups-a-l-aveugle/"
 abstract: >-
